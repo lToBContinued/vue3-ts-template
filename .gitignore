@@ -29,4 +29,3 @@ coverage
 
 *.tsbuildinfo
 stats.html
-.env

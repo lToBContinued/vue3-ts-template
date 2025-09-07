@@ -18,7 +18,8 @@ const resolve = (url: string): string => {
  * @see https://vite.dev/config/
  */
 export default defineConfig((mode): UserConfig => {
-  const env = loadEnv(mode as any, process.cwd()) // 获取各个环境下对应的变量
+  const env = loadEnv(mode.mode as any, process.cwd(), 'VITE_') // 获取各个环境下对应的变量
+  console.log(env)
 
   return {
     base: './',
